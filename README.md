@@ -19,8 +19,7 @@ A simple Rock Paper Scissors game built using HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-https://jamhambo.github.io/Rock-Paper-Scissors/
-
+https://jamhambo.github.io/Rock-Paper-Scissor-MP/
 ## How to Run
 
 1. Clone the repository:
