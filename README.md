@@ -24,7 +24,7 @@ https://jamhambo.github.io/Rock-Paper-Scissor-MP/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/JAMHAMBO/Rock-Paper-Scissors.git
+   git clone https://github.com/JAMHAMBO/Rock-Paper-Scissor-MP.git
    ```
 
 2. Open `index.html` in your browser.
